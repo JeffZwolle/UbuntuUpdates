@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <zabbix_export>
-    <version>6.0</version>
-    <date>2023-02-02T10:40:19Z</date>
-    <groups>
-        <group>
-            <uuid>148cda72321449c09f874270ebb09416</uuid>
-            <name>Linux servers misc</name>
-        </group>
-    </groups>
+    <version>7.4</version>
+    <template_groups>
+        <template_group>
+            <uuid>fc170c4ca09e41bbbaa865dc9cb5b328</uuid>
+            <name>JeffZwolle</name>
+        </template_group>
+    </template_groups>
     <templates>
         <template>
             <uuid>a4c0b2a9f46d4f94b76c0a1100ef5645</uuid>
@@ -15,7 +14,7 @@
             <name>Linux Updates</name>
             <groups>
                 <group>
-                    <name>Linux servers misc</name>
+                    <name>JeffZwolle</name>
                 </group>
             </groups>
             <items>
@@ -24,9 +23,7 @@
                     <name>Updates.sh</name>
                     <type>TRAP</type>
                     <key>updates.sh</key>
-                    <delay>0</delay>
                     <history>365d</history>
-                    <trends>0</trends>
                     <value_type>TEXT</value_type>
                     <triggers>
                         <trigger>
